@@ -1,10 +1,9 @@
 ## Getting Started
 
 * [Getting Started with Common](https://github.com/Dsiner/Common/wiki)
-    * [About Common](https://github.com/Dsiner/Common/wiki)
-    * [Feature](https://github.com/Dsiner/Common/wiki)
 
-* [Component](https://github.com/Dsiner/Common/wiki/Component-UI-1-Standard)
+## Guide
+* [UI Components](https://github.com/Dsiner/Common/wiki/Component-UI-1-Standard)
     * [Standard](https://github.com/Dsiner/Common/wiki/Component-UI-1-Standard)
     * [TitleLayout](https://github.com/Dsiner/Common/wiki/Component-UI-2-TitleLayout)
     * [DSLayout](https://github.com/Dsiner/Common/wiki/Component-UI-3-DSLayout)
@@ -15,12 +14,12 @@
     * [Popup](https://github.com/Dsiner/Common/wiki/Component-UI-8-Popup)
     * [NoticeLayout](https://github.com/Dsiner/Common/wiki/Component-UI-9-NoticeLayout)
     * [BadgeView](https://github.com/Dsiner/Common/wiki/Component-UI-10-BadgeView)
-	
-## Guide
 * [MVP Base](https://github.com/Dsiner/Common/wiki/Feature-Mvp)
 * [MVP Customization](https://github.com/Dsiner/Common/wiki/Feature-AutoLoader)
     * [Auto Loader](https://github.com/Dsiner/Common/wiki/Feature-Mvp-AutoLoader)
     * [Auto Pager](https://github.com/Dsiner/Common/wiki/Feature-Mvp-AutoPager)
+* [Components](https://github.com/Dsiner/Common/wiki)
+* [Tools](https://github.com/Dsiner/Common/wiki)
 
 ## Information
 * [Change Log](https://github.com/Dsiner/Common)
