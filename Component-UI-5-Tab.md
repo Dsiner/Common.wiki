@@ -1,3 +1,7 @@
+<p>
+   <img src="https://github.com/Dsiner/Resouce/blob/master/lib/Common/component-ui-tab.gif" width="320" alt="Screenshot"/>
+</p>
+
 ### 一、SegementView
 ----------------------------------------------------------------------------------------------------
 #### 1. Xml布局中添加

@@ -1,8 +1,12 @@
+<p>
+   <img src="https://github.com/Dsiner/Resouce/blob/master/lib/Common/common.gif" width="320" alt="Screenshot"/>
+</p>
+
 ### Prepare
 ```java
     1).LoaderModel
     2).LoaderAdapter
-    3).LoaderActivity、LoaderFragment、LoaderPresenter、ILoaderView
+    3).PagerActivity、LoaderLazyFragment、LoaderPresenter、ILoaderView
 ```
 
 #### 1.LoaderModel
@@ -73,9 +77,9 @@ public class LoaderPresenter extends AbsPresenter<LoaderModel> {
 }
 ```
 
-#### 5.LoaderFragment
+#### 5.LoaderLazyFragment
 ```java
-public class LoaderFragment extends AbsFragment<LoaderModel, LoaderPresenter> implements ILoaderView {
+public class LoaderLazyFragment extends AbsLazyFragment<LoaderModel, LoaderPresenter> implements ILoaderView {
 
     @Override
     public LoaderPresenter getPresenter() {
@@ -95,15 +99,29 @@ public class LoaderFragment extends AbsFragment<LoaderModel, LoaderPresenter> im
 }
 ```
 
-#### 6.LoaderActivity
+#### 6.PagerActivity
 ```java
-public class LoaderActivity extends BaseFragmentActivity {
+public class PagerActivity extends AbsFragmentActivity {
+
+    @Override
+    protected List<String> getTitles() {
+        return Arrays.asList("TITLE0", "TITLE1", "TITLE2", "TITLE3");
+    }
+
+    @Override
+    protected List<Fragment> getFragments() {
+        List<Fragment> fragments = new ArrayList<>();
+        fragments.add(new LoaderLazyFragment());
+        fragments.add(new LoaderLazyFragment());
+        fragments.add(new LoaderLazyFragment());
+        fragments.add(new LoaderLazyFragment());
+        return fragments;
+    }
 
     @Override
     protected void init() {
-        tlTitle.setText(R.id.tv_title_title, "Loader");
-        getSupportFragmentManager().beginTransaction()
-                .replace(R.id.fragment_content, new LoaderFragment()).commitAllowingStateLoss();
+        super.init();
+        tlTitle.setText(R.id.tv_title_title, "Pager");
     }
 }
 ```

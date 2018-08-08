@@ -1,3 +1,7 @@
+<p>
+   <img src="https://github.com/Dsiner/Resouce/blob/master/lib/Common/component-ui-alert.gif" width="320" alt="Screenshot"/>
+</p>
+
 #### 1. Loading...
 ----------------------------------------------------------------------------------------------------
 ```xml

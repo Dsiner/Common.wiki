@@ -19,8 +19,8 @@
 ## Guide
 * [MVP Base](https://github.com/Dsiner/Common/wiki/Feature-Mvp)
 * [MVP Customization](https://github.com/Dsiner/Common/wiki/Feature-AutoLoader)
-    * [Auto Loader](https://github.com/Dsiner/Common/wiki/Feature-AutoLoader)
-    * [Pager](https://github.com/Dsiner/Common/wiki/Feature-Pager)
+    * [Auto Loader](https://github.com/Dsiner/Common/wiki/Feature-Mvp-AutoLoader)
+    * [Auto Pager](https://github.com/Dsiner/Common/wiki/Feature-Mvp-AutoPager)
 
 ## Information
 * [Change Log](https://github.com/Dsiner/Common)

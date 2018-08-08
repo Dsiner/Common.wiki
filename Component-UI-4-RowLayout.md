@@ -1,3 +1,7 @@
+<p>
+   <img src="https://github.com/Dsiner/Resouce/blob/master/lib/Common/component-ui-row.png" width="320" alt="Screenshot"/>
+</p>
+
 #### 1. Xml布局中添加
 ```xml
     <com.d.lib.common.view.RowLayout
